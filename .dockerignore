@@ -1,0 +1,4 @@
+.git
+**/__pycache__
+data
+models/hash_encoder/build
